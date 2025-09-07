@@ -1,0 +1,7 @@
+nums = [1,2,3,4,5]
+
+squares = list(map(lambda x: x*x, nums))
+print(squares)  
+#map() → apply a function to every element of a list (or any sequence).
+
+#It does not change original list → instead gives a new list.

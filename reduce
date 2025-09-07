@@ -1,0 +1,25 @@
+from functools import reduce # to use reduce function
+
+nums = [1, 2, 3, 4, 5]
+
+total = reduce(lambda a, b: a + b, nums)# adds all elements of list
+print(total)# 15
+
+
+
+from functools import reduce
+
+nums = [1, 2, 3, 4]
+
+product = reduce(lambda a, b: a * b, nums)
+print(product)
+# 24   # multiplies all elements of list
+
+
+from functools import reduce
+
+nums = [10, 25, 7, 50, 32]
+
+maximum = reduce(lambda a, b: a if a > b else b, nums)
+print(maximum)
+# 50   # finds maximum element in list

@@ -1,0 +1,31 @@
+def factorial(n):
+    if n == 0 or n == 1:   # base condition
+        return 1
+    else:
+        return n * factorial(n-1)   # recursion call
+
+print(factorial(1))   
+
+
+
+def fibonacci(n):# function to return nth Fibonacci number
+    if n == 0:       # Base case
+        return 0 # first Fibonacci number is 0
+    elif n == 1:     # Base case
+        return 1 # second Fibonacci number is 1
+    else:            # Recursive call
+        return fibonacci(n-1) + fibonacci(n-2)# sum of previous two Fibonacci numbers
+
+# Print first 6 numbers
+for i in range(6):#
+    print(fibonacci(i), end=" ")# 0 1 1 2 3 5
+
+
+
+def sum_numbers(n):# function to return sum of first n natural numbers
+    if n == 0:     # base case
+        return 0# sum of first 0 numbers is 0
+    else:
+        return n + sum_numbers(n-1)# recursive call 
+
+print(sum_numbers(5))   # 15

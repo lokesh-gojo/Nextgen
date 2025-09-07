@@ -1,0 +1,7 @@
+# Normal function
+def square(x):
+    return x*x
+
+# Same using lambda
+square = lambda x: x*x
+print(square(6))   # 36

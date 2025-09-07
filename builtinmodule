@@ -1,0 +1,19 @@
+
+import datetime
+now = datetime.datetime.now() # current date and time
+print ("Current date and time :", now)
+
+print(now.strftime("%A"))   # Wednesday (Day name)
+print(now.strftime("%d-%m-%Y"))  # 27-08-2025
+print(now.strftime("%I:%M %p"))  # 04:45 PM
+print(now.strftime("%B"))  # August (Month name)
+print(now.strftime("%Y"))  # 2025 (Year with century)
+print(now.strftime("%H:%M:%S"))  # 16:45:30 (24-hour clock)
+print(now.strftime("%a, %d %b %Y %H:%M:%S"))  # Wed, 27 Aug 2025 16:45:30 (Abbreviated weekday and month names)
+
+from math import sqrt, factorial
+print(sqrt(25))       # 5.0
+print(factorial(4))   # 24
+
+import math as m
+print(m.pi)

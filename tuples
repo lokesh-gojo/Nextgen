@@ -1,0 +1,11 @@
+numbers = (10, 20, 30, 40)
+print(numbers[0])   # 10
+
+# Tuple immutability check
+# numbers[0] = 99 ❌ Error (cannot modify)
+
+# Packing & Unpacking
+person = ("Arun", 21, "ECE")
+name, age, dept = person
+print(dept)   # Arun
+print(age)    

@@ -1,0 +1,92 @@
+import numpy as np
+
+# 2D array (matrix)
+mat = np.array([[1, 2, 3],
+                [4, 5, 6],
+                [7, 8, 9]])
+
+print("Matrix:\n", mat)
+
+# Shape (rows × columns)
+print("Shape:", mat.shape)   # (3, 3)
+
+# Access element
+print("Element at (0,1):", mat[0, 1])   # 2
+
+# Row and Column
+print("First row:", mat[0])     # [1 2 3]
+print("First column:", mat[:,0])  # [1 4 7]
+
+# Operations
+print("Transpose:\n", mat.T)
+print("Sum of all elements:", np.sum(mat))
+print("Row-wise sum:", np.sum(mat, axis=1))  # [ 6 15 24]
+print("Column-wise sum:", np.sum(mat, axis=0))  # [12 15 18]
+import numpy as np
+
+# Define two 2D arrays
+A = np.array([[1, 2],
+              [3, 4]])
+
+B = np.array([[5, 6],
+              [7, 8]])
+
+# Normal multiplication (element-wise)
+print("Element-wise multiplication:\n", A * B)
+
+# Matrix multiplication (dot product)
+print("Matrix multiplication:\n", np.dot(A, B))
+
+# Shortcut operator (@)
+print("Matrix multiplication using @:\n", A @ B)
+
+
+import numpy as np
+
+# 1 to 10 kulla random number
+print(np.random.randint(1, 11))
+
+
+# 5 random numbers (0–9 kulla)
+print(np.random.randint(0, 10, size=5))
+# 2x3 matrix random numbers (0–9 kulla)
+
+
+# 2x3 matrix with random integers
+print(np.random.randint(1, 100, size=(2, 3)))
+print(np.random.randint(0, 10, size=(2, 3)))
+
+import numpy as np
+
+arr = np.array([10, 20, 30, 40, 50])
+
+print("Sum:", np.sum(arr))      # 150
+print("Min:", np.min(arr))      # 10
+print("Max:", np.max(arr))      # 50
+print("Mean:", np.mean(arr))    # 30.0
+print("Median:", np.median(arr))  # 30.0
+
+
+
+arr = np.array([1, 2, 3, 4, 5, 6])
+
+reshaped = arr.reshape(2, 3)   # 2 rows, 3 columns
+print(reshaped)
+print("Reshaped array:\n", reshaped)
+
+arr = np.array([4, 9, 16, 25])
+
+print("Square root:", np.sqrt(arr))       # [2. 3. 4. 5.]
+print("Standard Deviation:", np.std(arr)) 
+
+
+
+a = np.array([[1, 2],
+              [3, 4]])
+
+b = np.array([[5, 6],
+              [7, 8]])
+
+print("Matrix Addition:\n", a + b)
+print("Matrix Multiplication:\n", np.dot(a, b))
+print("Element-wise Multiplication:\n", a * b)

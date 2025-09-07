@@ -1,0 +1,16 @@
+student = {"name": "Arun", "age": 20, "dept": "ECE"}
+
+print(student["name"])      # Arun
+print(student.get("age"))   # 20
+
+# Add / Update
+student["mark"] = 95
+print(student)   # {'name':'Arun','age':20,'dept':'ECE','mark':95}
+
+# Delete
+student.pop("dept")
+print(student)   # {'name':'Arun','age':20,'mark':95}
+
+# Loop
+for key, value in student.items():
+    print(key, ":", value)

@@ -1,0 +1,24 @@
+import statistics
+
+nums = [10, 20, 30, 40, 50]
+
+print(statistics.mean(nums))   # 30 (average)
+print(statistics.median(nums)) # 30 (middle value)
+print(statistics.stdev(nums))  # 15.81 (standard deviation)
+print(statistics.variance(nums)) # 250 (variance)
+print(statistics.mode([1, 2, 2, 3, 4])) # 2 (most common value)
+print(statistics.harmonic_mean([1, 2, 3, 4])) # 1.92 (harmonic mean)
+print(statistics.geometric_mean([1, 2, 3, 4])) # 2.21 (geometric mean)
+
+
+
+import math
+
+print(math.sqrt(16))   # 4.0
+print(math.pi)         # 3.141592...
+print(math.factorial(5)) # 120
+
+
+import numpy as np
+array = np.array([1, 2, 3, 4, 5])
+print(array * 8)  # [ 8 16 24 32 40]
